@@ -1,0 +1,14 @@
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\bin\Debug\net9.0\Polimorfismo.exe
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\bin\Debug\net9.0\Polimorfismo.deps.json
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\bin\Debug\net9.0\Polimorfismo.runtimeconfig.json
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\bin\Debug\net9.0\Polimorfismo.dll
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\bin\Debug\net9.0\Polimorfismo.pdb
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.AssemblyInfoInputs.cache
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.AssemblyInfo.cs
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.csproj.CoreCompileInputs.cache
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.dll
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\refint\Polimorfismo.dll
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.pdb
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\Polimorfismo.genruntimeconfig.cache
+c:\Users\ESTUDIANTES.106-26\Desktop\ejercicios2\Polimorfismo\obj\Debug\net9.0\ref\Polimorfismo.dll
